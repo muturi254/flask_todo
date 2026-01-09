@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+    <h1>Greeetings</h1>
+    {% for greeting in greetings %}
+        <li>{{ greeting }}</li>
+    {% endfor %}
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, accusamus commodi inventore error esse adipisci id maiores fugiat est molestias similique, dolor nihil laboriosam in culpa, voluptas ipsa quidem blanditiis.</p>
+{% endblock %}

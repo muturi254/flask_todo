@@ -1,0 +1,10 @@
+Assignment
+ - Status code
+ - Wsgi
+    - Asgi
+
+   - mvc
+      - Mvt
+   - with keyword pythod
+   - using flask migrate how to rename a column
+   - How to create a many to many
